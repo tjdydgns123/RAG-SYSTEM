@@ -1,0 +1,8 @@
+langchain-community
+langchain-text-splitters
+langchain-ollama
+langchain-qdrant
+qdrant-client
+pymupdf
+FlagEmbedding
+fastembed

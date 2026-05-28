@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Qdrant local storage (binary vector DB)
+qdrant_storage/
+
+# Source documents (user-supplied data)
+docs/*
+!docs/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
